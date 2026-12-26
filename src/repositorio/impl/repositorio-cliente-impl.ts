@@ -18,8 +18,8 @@ export default class RepositorioClienteImpl implements IRepositorioCliente{
 
     public buscarPorId(id:number): Cliente {
         return this.listaClientes.find(
-            cliente => cliente.id == id
-        );
+  (cliente) => cliente.id === id
+)!;
     }
 
     public salvar(cliente:Cliente): void{
@@ -47,7 +47,7 @@ export default class RepositorioClienteImpl implements IRepositorioCliente{
     }
 
     //Apenas para simular a chave incremental do banco de dados
-    //Retorna o próximo valor do identificado para que não 
+    //Retorna o próximo valor do identificado para que não
     //haja duplicidade de identificadores
     public obterProximoId(): number{
         
@@ -59,7 +59,7 @@ export default class RepositorioClienteImpl implements IRepositorioCliente{
                 this.listaClientes.length - 1
             ];
 
-            //Incrementa o identificador 
+            //Incrementa o identificador
             //para ser usado um novo registro
             return ultimoRegistro.id + 1;
         }

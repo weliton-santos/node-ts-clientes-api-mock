@@ -12,5 +12,5 @@ npm install
 ## Para rodar o programa:
 
 ```bash
-npm rum start
+npm run start
 ```

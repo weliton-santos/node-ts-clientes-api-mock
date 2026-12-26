@@ -16,7 +16,7 @@ export default class DadosCliente{
 
         //converte a lista de objetos genéricos para 
         //uma lista de objetos do tipo Cliente
-        json_para_objeto.forEach( (element) => {
+        json_para_objeto.forEach( (element: any) => {
 
             //vamos percorrer elemento por elemento 
             //e criar um objeto Cliente
