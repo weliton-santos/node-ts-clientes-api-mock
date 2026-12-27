@@ -28,7 +28,7 @@ console.log(buscaPesso);
 //Atualizar registro
 console.log("-------- Atualizar Registro ------");
 buscaPesso.email = "novo_email@teste.com.br";
-buscaPesso.anoNacimento = 2000;
+buscaPesso.anoNascimento = 2000;
 repositorio.atualizar(buscaPesso.id, buscaPesso);
 console.log(repositorio.listarTodos());
 

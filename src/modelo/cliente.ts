@@ -2,14 +2,14 @@ export default class Cliente{
     id: number;
     nome: string;
     email: string;
-    anoNacimento:number;
+    anoNascimento:number;
 
     constructor(id: number, nome: string, 
-        email:string, anoNacimento:number){
+        email:string, anoNascimento:number){
 
         this.id = id;
         this.nome = nome;
         this.email = email;
-        this.anoNacimento = anoNacimento;
+        this.anoNascimento = anoNascimento;
     }
 }
